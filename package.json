@@ -1,11 +1,13 @@
 {
-  "name": "quasar-plain-template",
+  "name": "quasar-barcode-generator",
   "version": "0.0.1",
-  "description": "All the templates of Quasar Framework are really great. But I wanted to remove all the unnecessary elements for a developer who likes to develop quasar without additional components. This is my start of quasar repos. All the repos with my Quasar Expereince will be updated with this template.",
+  "description": "Barcode generator built with Quasar Framework v1 and vue-barcode.",
   "productName": "Quasar Barcode Generator",
   "author": "KDJ - <kdjayakodypro@gmail.com>",
   "private": true,
   "scripts": {
+    "dev": "node scripts/run-quasar.js dev",
+    "build": "node scripts/run-quasar.js build",
     "test": "echo \"No test specified\" && exit 0"
   },
   "dependencies": {
@@ -18,7 +20,8 @@
     "vue-i18n": "^8.0.0"
   },
   "devDependencies": {
-    "@quasar/app": "^2.0.0",
+    "@quasar/app": "^2.4.4",
+    "@quasar/cli": "^1.4.0",
     "workbox-webpack-plugin": "^5.0.0"
   },
   "browserslist": [
@@ -33,7 +36,7 @@
     "last 5 Opera versions"
   ],
   "engines": {
-    "node": ">= 10.18.1",
+    "node": ">= 18",
     "npm": ">= 6.13.4",
     "yarn": ">= 1.21.1"
   }

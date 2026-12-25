@@ -1,34 +1,21 @@
 <template>
-<q-layout view="hHh Lpr lff">
-    <q-header reveal elevated>
-        <toolbar></toolbar>
+  <q-layout view="hHh lpR fFf">
+    <q-header elevated class="bg-primary text-white">
+      <q-toolbar>
+        <q-avatar class="q-mr-sm">
+          <img src="../assets/kdj_logo.svg" alt="KDJ" />
+        </q-avatar>
+        <q-toolbar-title>KDJ Barcode Generator</q-toolbar-title>
+      </q-toolbar>
     </q-header>
-    <drawer></drawer>
     <q-page-container>
-        <transition name="transitions" enter-active-class="animated slideInUp" leave-active-class="animated slideOutDown" mode="out-in">
-            <keep-alive>
-                <router-view />
-            </keep-alive>
-        </transition>
+      <router-view />
     </q-page-container>
-</q-layout>
+  </q-layout>
 </template>
 
 <script>
-import toolbar from "./common/toolbar";
-import tp_toolbar from "./common/toolbar";
-
-import drawer from "./common/drawer";
-
 export default {
-    data() {
-        return {};
-    },
-    components: {
-        toolbar: toolbar,
-        drawer: drawer
-    }
-};
+  name: 'Layout'
+}
 </script>
-
-<style></style>
