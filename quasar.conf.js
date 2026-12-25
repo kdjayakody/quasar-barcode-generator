@@ -9,7 +9,7 @@
 const path = require("path");
 const env = require("quasar-dotenv").config();
 
-module.exports = function (/* ctx */) {
+module.exports = function (ctx) {
   return {
     // https://quasar.dev/quasar-cli/supporting-ts
     supportTS: false,
@@ -47,7 +47,8 @@ module.exports = function (/* ctx */) {
 
     // Full list of options: https://quasar.dev/quasar-cli/quasar-conf-js#Property%3A-build
     build: {
-      vueRouterMode: 'history', // available values: 'hash', 'history'
+      vueRouterMode: 'hash', // GitHub Pages cannot rewrite history-mode routes
+      publicPath: ctx.prod ? '/quasar-barcode-generator/' : '/',
 
       // transpile: false,
 
